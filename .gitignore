@@ -1,0 +1,120 @@
+# =====================
+# Node / React Frontend
+# =====================
+
+node_modules/
+dist/
+build/
+
+.env
+.env.local
+.env.development
+.env.production
+
+.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+
+# =====================
+# Python Backend
+# =====================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.so
+
+.Python
+
+venv/
+env/
+.venv/
+
+pip-log.txt
+
+
+
+# =====================
+# Environment Variables
+# =====================
+
+.env
+*.env
+
+
+
+# =====================
+# AI / ML Files
+# =====================
+
+# Whisper models
+*.pt
+*.bin
+*.onnx
+
+# FAISS indexes
+*.index
+
+# Embeddings
+embeddings/
+vectors/
+
+# Generated transcripts
+transcripts/
+
+# Processed data
+data/
+outputs/
+
+
+
+# =====================
+# Audio / Video Files
+# =====================
+
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.webm
+
+
+
+# =====================
+# Logs
+# =====================
+
+*.log
+logs/
+
+
+
+# =====================
+# OS Files
+# =====================
+
+.DS_Store
+Thumbs.db
+
+
+
+# =====================
+# IDE
+# =====================
+
+.vscode/
+.idea/
+
+
+
+# =====================
+# Jupyter
+# =====================
+
+.ipynb_checkpoints/
